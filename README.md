@@ -22,11 +22,11 @@ More at **[keshav.codes](https://keshav.codes)** · social@keshav.codes
 <!--START_SECTION:waka-->
 
 ```txt
-Other        3 hrs 5 mins          ████████░░░░░░░░░░░░░░░░░   31.80 %
-Markdown     2 hrs 28 mins         ██████▒░░░░░░░░░░░░░░░░░░   25.48 %
-Java         1 hr 43 mins          ████▒░░░░░░░░░░░░░░░░░░░░   17.68 %
-SQL          58 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.98 %
-Bash         35 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.15 %
+Markdown     2 hrs 27 mins         ███████░░░░░░░░░░░░░░░░░░   27.65 %
+Other        2 hrs 1 min           █████▓░░░░░░░░░░░░░░░░░░░   22.75 %
+Java         1 hr 8 mins           ███▒░░░░░░░░░░░░░░░░░░░░░   12.82 %
+SQL          1 hr 3 mins           ███░░░░░░░░░░░░░░░░░░░░░░   11.95 %
+Bash         35 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.73 %
 ```
 
 <!--END_SECTION:waka-->
