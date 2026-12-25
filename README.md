@@ -22,11 +22,10 @@ More at **[keshav.codes](https://keshav.codes)** · social@keshav.codes
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown      1 hr 45 mins          █████████████░░░░░░░░░░░░   51.72 %
-Java          37 mins               ████▓░░░░░░░░░░░░░░░░░░░░   18.24 %
-Image (svg)   27 mins               ███▒░░░░░░░░░░░░░░░░░░░░░   13.48 %
-Other         17 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   08.75 %
-HTML          10 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.26 %
+Markdown      1 hr                  ██████████████░░░░░░░░░░░   56.61 %
+Image (svg)   27 mins               ██████▒░░░░░░░░░░░░░░░░░░   25.84 %
+Other         13 mins               ███▒░░░░░░░░░░░░░░░░░░░░░   12.67 %
+Bash          5 mins                █▒░░░░░░░░░░░░░░░░░░░░░░░   04.88 %
 ```
 
 <!--END_SECTION:waka-->
